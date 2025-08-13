@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bon! Kafe</title>
+    <link rel="stylesheet" href="style.css">
+    
+    
+
+    <style>
+        body {margin: 0; font-family: 'Arial', sans-serif; background-color: #fffaf0;}
+        header {background-color: #6b4c3b; color: white; padding: 20px; text-align: center;}
+        nav {background-color: #8b5c42; display: flex; justify-content: center;}
+        nav a {color: white; text-decoration: none; padding: 15px 20px; display: block;}
+        nav a:hover {background-color: #a47148;}
+        section {padding: 40px; text-align: center;}
+        .menu {display: flex; flex-wrap: wrap; justify-content: center; gap: 30px;}
+        .menu-item {border: 1px solid #ddd; padding: 20px; width: 250px; background-color: #fff; box-shadow: 2px 2px 8px rgba(0,0,0,0.1);}
+        .menu-item img {width: 100%; height: 180px; object-fit: cover; border-radius: 8px; margin-bottom: 10px;}
+        .order-btn {background-color: #6b4c3b; color: white; border: none; padding: 10px 15px; cursor: pointer; border-radius: 5px;}
+        .order-btn:hover {background-color: #8b5c42;}
+        footer {background-color: #6b4c3b; color: white; text-align: center; padding: 15px;}
+        .modal {display: none; position: fixed; z-index: 1000; left: 0; top: 0; width: 100%; height: 100%; background-color: rgba(0,0,0,0.5);}
+        .modal-content {background-color: white; margin: 10% auto; padding: 20px; width: 300px; border-radius: 8px; text-align: center;}
+        .modal-content input, .modal-content textarea {width: 90%; padding: 8px; margin: 8px 0;}
+        .close {float: right; font-size: 18px; cursor: pointer; color: red;}
+    </style>
+</head>
+<body>
+
+<!-- Til tanlash va logotip qismi -->
+<div style="display: flex; align-items: center; justify-content: center; gap: 15px; padding: 10px;">
+    <!-- Logotip -->
+    <img src="./img/images.png" alt="Bon! logo" style="height: 150px;">
+    <link rel="stylesheet" href="./style.css">
+
+    <!-- Til tugmalari -->
+    <div>
+        <a href="index.html" style="padding: 8px 14px; background: brown; color: white; text-decoration: none; border-radius: 5px;">O‘zbekcha</a>
+        <a href="indexru.html" style="padding: 8px 14px; background: brown; color: white; text-decoration: none; border-radius: 5px;">Русский</a>
+    </div>
+</div>
+
+</div>
+
+
+<nav>
+    <a href="login.html">ro'yhatdan o'tish</a>
+    <a href="./menu .html">Menyu</a>
+    <a href="menyu.html">Biz haqimizda</a>
+     <a href="aloqa.html">Filiallarimiz</a>
+   <a href="feedback.html">Bizni Baxolang!</a>
+   <a href="tglic.html">Ulanish</a>
+   <a href="yetqazin.html">yetkazib berish</a>
+   <a href="help.html">Support</a>
+
+</nav>
+
+<section id="menu">
+    <h2>Menyu</h2>
+    <div class="menu">
+        <div class="menu-item">
+            <img src="./img/images.jpg" alt="Kapuchino">
+            <h3>Kapuchino</h3>
+            <p>30,000 so'm</p>
+            <button class="order-btn" onclick="openModal('Kapuchino')">Buyurtma berish</button>
+        </div>
+        <div class="menu-item">
+            <img src="./img/tiramisu-square.jpg" alt="Tiramisu">
+            <h3>Tiramisu</h3>
+            <p>70,000 so'm</p>
+            <button class="order-btn" onclick="openModal('Tiramisu')">Buyurtma berish</button>
+        </div>
+        <div class="menu-item">
+            <img src="./img/chizkeyk.jpg" alt="Chizkeyk">
+            <h3>Chizkeyk</h3>
+            <p>40,000 so'm</p>
+            <button class="order-btn" onclick="openModal('Chizkeyk')">Buyurtma berish</button>
+        </div>
+        <div class="menu-item">
+            <img src="./img/amerikano.jpg" alt="Amerikano">
+            <h3>Amerikano</h3>
+            <p>30,000 so'm</p>
+            <button class="order-btn" onclick="openModal('Amerikano')">Buyurtma berish</button>
+        </div>
+        <div class="menu-item">
+            <img src="./img/makaron.jpg" alt="Makaron">
+            <h3>Makaron (shirinlik)</h3>
+            <p>120,000 so'm</p>
+            <button class="order-btn" onclick="openModal('Makaron')">Buyurtma berish</button>
+        </div>
+        <div class="menu-item">
+            <img src="./img/heart-shaped-latte-art-white-600nw-2506388167.webp" alt="Latte">
+            <h3>Latte</h3>
+            <p>30,000 so'm</p>
+            <button class="order-btn" onclick="openModal('Latte')">Buyurtma berish</button>
+        </div>
+    </div>
+    <div class="menu-item">
+            <img src="./img/somsa foto.jpg" alt="somsa">
+            <h3>somsa (ovqat)</h3>
+            <p>6.000 so'm</p>
+            <button class="order-btn" onclick="openModal('somsa')">Buyurtma berish</button>
+        </div>
+      
+</section>
+
+<section id="about">
+    <h2>Biz haqimizda</h2>
+    <p>"Bon!" — bu shirinlik va barista san’atining mukammal uyg‘unligi. Biz sizga nafis desertlar va ajoyib kofe taklif qilamiz.</p>
+</section>
+
+<section id="contact">
+    <h2>Aloqa</h2>
+    <p>📞 Telefon: +998 90 123 45 67</p>
+    <p>📍 Manzil: Abu saxiy 27 UY</p>
+    <p>📷 Instagram: <a href="https://instagram.com/bonkafe" target="_blank">@bonkafe</a></p>
+</section>
+
+
+
+<footer>
+    <p>&copy; 2025 Bon! Kafe. Barcha huquqlar himoyalangan.</p>
+</footer>
+
+<div id="orderModal" class="modal">
+    <div class="modal-content">
+        <span class="close" onclick="closeModal()">&times;</span>
+        <h3 id="orderTitle"></h3>
+        <input type="text" id="name" placeholder="Ismingiz" required>
+        <input type="text" id="phone" placeholder="Telefon raqamingiz" required>
+        <button class="order-btn" onclick="submitOrder()">Yuborish</button>
+    </div>
+</div>
+
+
+
+
+<script src="script.js"></script>
+</body>
+</html>
